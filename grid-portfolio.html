@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Test Аспект Перемен</title>
+
+  <meta name="description"
+        content="«Аспект Перемен» — фанатская серия комиксов по League of Legends: выпуски, команда проекта и контакты." />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="img/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/grid-styles.css" />
+</head>
+
+<body>
+  <div class="test">
+    
+  </div>
+  <div class="page-bg" aria-hidden="true">
+    <img src="img/ZoeHelloART.png" alt="" />
+  </div>
+
+  <a class="skip-link" href="#main">Перейти к контенту</a>
+
+  <div class="site-wrapper">
+    <header class="site-header" role="banner">
+      <div class="header-inner surface">
+        <details class="menu">
+          <summary class="header-toggle" aria-label="Открыть меню">
+            <span class="header-toggle__icon" aria-hidden="true">
+              <img class="icon icon--closed" src="img/menu-burger.png" alt="" />
+              <img class="icon icon--open" src="img/cross.png" alt="" />
+            </span>
+
+            <span class="header-toggle__text text--closed">Меню</span>
+            <span class="header-toggle__text text--open">Закрыть</span>
+          </summary>
+
+          <div class="menu-overlay" role="dialog" aria-modal="true" aria-label="Меню">
+            <div class="menu-overlay__panel">
+              <nav class="menu-overlay__nav" aria-label="Навигация">
+                <div class="menu-overlay__image">
+                  <img src="img/menu-image.png" alt="Иллюстрация" />
+                </div>
+
+                <ul class="menu-overlay__list">
+                  <li>
+                    <a class="menu-link" href="#work">
+                      <span class="menu-item__title">Выпуски</span>
+                      <span class="menu-item__text">Читать комиксы</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="menu-link" href="#about">
+                      <span class="menu-item__title">Команда</span>
+                      <span class="menu-item__text">Сценарист и художник</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="menu-link" href="#contacts">
+                      <span class="menu-item__title">Контакты</span>
+                      <span class="menu-item__text">Связаться</span>
+                    </a>
+                  </li>
+                </ul>
+
+                <ul class="menu-overlay__list">
+                  <li>
+                    <a class="menu-link" href="#work">
+                      <span class="menu-item__title">VK</span>
+                      <span class="menu-item__text">Альбомы и посты</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="menu-link" href="#work">
+                      <span class="menu-item__title">WEBTOON</span>
+                      <span class="menu-item__text">Онлайн-главы</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="menu-link" href="#about">
+                      <span class="menu-item__title">О проекте</span>
+                      <span class="menu-item__text">Кто мы и что делаем</span>
+                    </a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <main id="main" class="main" role="main">
+      <section class="intro surface" aria-labelledby="project-title">
+        <img class="intro-image" src="img/ZoeHelloART.png" alt="Аспект Перемен — обложка проекта" />
+
+        <h1 id="project-title" class="intro-title">АСПЕКТ ПЕРЕМЕН</h1>
+
+        <p class="intro-subtitle">
+          Фанатская серия комиксов по знаменитой игровой франшизе League of Legends
+        </p>
+      </section>
+
+      <section id="work" class="work surface" aria-labelledby="work-title">
+        <h2 id="work-title" class="section-title">Выпуски</h2>
+
+        <div class="gallery">
+          <article class="card">
+            <a class="card-link" href="https://vk.com/album-120177323_257770627" target="_blank" rel="noopener noreferrer">
+              <img src="img/Comic1.png" alt="Сквозь Миры" />
+            </a>
+            <h3>Сквозь Миры</h3>
+            <p>Пилотный выпуск серии "Аспект Перемен", узнай как началась история</p>
+          </article>
+
+          <article class="card">
+            <a class="card-link" href="https://www.webtoons.com/en/canvas/the-aspect-of-change/list?title_no=514228"
+               target="_blank" rel="noopener noreferrer">
+              <img src="img/Comic2.png" alt="Аспект Перемен #1" />
+            </a>
+            <h3>Аспект Перемен #1</h3>
+            <p>Мрачному спутнику Зои надоедает её компания и тот бросает девочку совсем одну, неужели дружбе пришел конец?</p>
+          </article>
+
+          <article class="card">
+            <a class="card-link" href="https://www.webtoons.com/en/canvas/the-aspect-of-change/list?title_no=514228"
+               target="_blank" rel="noopener noreferrer">
+              <img src="img/Comic3.png" alt="Аспект Перемен #2" />
+            </a>
+            <h3>Аспект Перемен #2</h3>
+            <p>Каин скрывает, что его приследует имперская армия, а Зои скрывает свою личность богини. К чему это приведет?</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about surface" aria-labelledby="about-title">
+        <div class="about-text">
+          <h2 id="about-title" class="section-title">Сценарист</h2>
+
+          <h3 class="about-subtitle">Fungerrus</h3>
+
+          <ul>
+            <li>Начинающий сценарист.</li>
+            <li>Пишу истории и сценарии для комиксов, вдохновлённые играми, мифологией и фэнтези.</li>
+            <li>Люблю прорабатывать персонажей, их мотивацию и внутренние конфликты.</li>
+          </ul>
+
+          <h3 class="about-subtitle">Чем занимаюсь</h3>
+          <ul>
+            <li>Сценарии и сюжет для фанатских и авторских проектов</li>
+            <li>Работа с лором и уже существующими вселенными</li>
+            <li>Совместная работа с художниками над комиксами</li>
+          </ul>
+        </div>
+
+        <div class="about-photo">
+          <img src="img/MyLogo.png" alt="Иконка Fungerrus" />
+        </div>
+      </section>
+
+      <section class="about about--artist surface" aria-labelledby="artist-title">
+        <div class="about-photo">
+          <img src="img/ARTLogo.png" alt="OdekoYma — художник проекта" />
+        </div>
+
+        <div class="about-text">
+          <h2 id="artist-title" class="section-title">Художник проекта</h2>
+
+          <h3 class="about-subtitle">OdekoYma</h3>
+
+          <ul>
+            <li>Художник и соавтор фанатской серии комиксов «Аспект Перемен».</li>
+            <li>Отвечает за визуальный стиль, атмосферу и образы персонажей.</li>
+          </ul>
+
+          <h3 class="about-subtitle">Чем занимаюсь</h3>
+          <ul>
+            <li>В работах делает упор на эмоции, цвет и динамику.</li>
+            <li>Вдохновляясь вселенной League of Legends и аниме-эстетикой.</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer id="contacts" class="site-footer surface" role="contentinfo">
+        <p>
+          Контакты:
+          <a href="mailto:test-mail@email.coma">test-mail@email.coma</a>
+          · <span class="socials">Telegram · VK · WEBTOON</span>
+        </p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
